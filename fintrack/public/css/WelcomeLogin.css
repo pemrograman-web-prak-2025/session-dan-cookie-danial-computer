@@ -1,0 +1,142 @@
+/* --- Basic Setup & Background --- */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0a1f2e; /* dark blue */
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+#particle-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.content-container {
+    position: relative;
+    z-index: 2;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.content-container > h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1abc9c; /* teal */
+    margin-bottom: 15px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.content-container > p {
+    font-size: 1.2rem;
+    color: #bdc3c7;
+    line-height: 1.6;
+    max-width: 600px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+/* --- Button --- */
+.login-btn, form button {
+    display: inline-block;
+    min-width: 250px;
+    max-width: 80%;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #1abc9c;
+    color: #0a1f2e;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.login-btn:hover, form button:hover {
+    background: #16a085;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.35);
+}
+
+/* --- Form --- */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    background: #162b3c;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: background 0.2s, border 0.2s;
+}
+
+form input:focus {
+    background: #1f3b51;
+    border: 1px solid #1abc9c;
+}
+
+/* --- Links --- */
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #bdc3c7;
+}
+
+.register-link a {
+    color: #1abc9c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* --- Messages --- */
+.error {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.success {
+    color: #2ecc71;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* --- Responsif --- */
+@media screen and (max-width: 768px) {
+    .login-btn, form button { font-size: 1rem; padding: 12px 25px; min-width: 200px; }
+}
+
+@media screen and (max-width: 480px) {
+    .login-btn, form button { font-size: 0.95rem; padding: 10px 20px; min-width: 160px; }
+}
